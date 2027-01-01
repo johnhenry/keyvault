@@ -2,6 +2,11 @@
 
 All notable changes to `@johnhenry/keyvault`. Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow semver (0.x: minor bumps may break).
 
+## [0.2.0] - Unreleased
+
+### Changed
+- Needs Node 26 or newer (`engines.node: ">=26.0.0"`, was `>=22`). On an older Node, npm can install 0.1.0 without a warning. The API and the record format are the same; browsers and Deno are not affected.
+
 ## [0.1.0] - Unreleased
 
 First release. Consolidates the password-based crypto that p2pws (`backup.mjs`, `login.mjs`) and
